@@ -3,10 +3,10 @@
   "title": "The Funniest One-Line Late Excuse",
   "entrypoint": "main.ts",
   "artifact": "/output/entry.txt",
-  "entry_txt": "I missed two buses because a stranger started crying next to me and getting on felt like a second betrayal.",
-  "chars": 107,
-  "bytes": 107,
-  "words": 20,
+  "entry_txt": "A guy at my bus stop was getting dumped on speakerphone, and I couldn't be the second person to leave him.",
+  "chars": 106,
+  "bytes": 106,
+  "words": 21,
   "sentences": 1,
   "deterministic": true
 }
