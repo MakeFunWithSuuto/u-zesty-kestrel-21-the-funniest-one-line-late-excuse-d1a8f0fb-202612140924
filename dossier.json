@@ -3,10 +3,10 @@
   "title": "The Funniest One-Line Late Excuse",
   "entrypoint": "main.ts",
   "artifact": "/output/entry.txt",
-  "entry_txt": "A guy at my bus stop was getting dumped on speakerphone, and I couldn't be the second person to leave him.",
-  "chars": 106,
-  "bytes": 106,
-  "words": 21,
+  "entry_txt": "My neighbor asked me to hold his ladder for a second, then refused to come down from the roof until I took a side in the divorce.",
+  "chars": 129,
+  "bytes": 129,
+  "words": 27,
   "sentences": 1,
   "deterministic": true
 }
