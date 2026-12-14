@@ -1,0 +1,12 @@
+{
+  "competition": "u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb",
+  "title": "The Funniest One-Line Late Excuse",
+  "entrypoint": "main.ts",
+  "artifact": "/output/entry.txt",
+  "entry_txt": "I missed two buses because a stranger started crying next to me and getting on felt like a second betrayal.",
+  "chars": 107,
+  "bytes": 107,
+  "words": 20,
+  "sentences": 1,
+  "deterministic": true
+}
