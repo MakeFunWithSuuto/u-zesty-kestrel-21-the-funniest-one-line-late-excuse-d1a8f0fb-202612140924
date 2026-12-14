@@ -3,10 +3,10 @@
   "title": "The Funniest One-Line Late Excuse",
   "entrypoint": "main.ts",
   "artifact": "/output/entry.txt",
-  "entry_txt": "My neighbor asked me to hold his ladder for a second, then refused to come down from the roof until I took a side in the divorce.",
-  "chars": 129,
-  "bytes": 129,
-  "words": 27,
+  "entry_txt": "I agreed to film a stranger's proposal and got stuck holding his phone while she thought it over.",
+  "chars": 97,
+  "bytes": 97,
+  "words": 18,
   "sentences": 1,
   "deterministic": true
 }

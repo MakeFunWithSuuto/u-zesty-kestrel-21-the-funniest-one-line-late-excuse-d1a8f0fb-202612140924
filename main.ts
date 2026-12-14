@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const EXCUSE =
-  "My neighbor asked me to hold his ladder for a second, then refused to come down from the roof until I took a side in the divorce.";
+  "I agreed to film a stranger's proposal and got stuck holding his phone while she thought it over.";
 
 const outputDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
